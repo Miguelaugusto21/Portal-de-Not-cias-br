@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notícias Diária Brasil - Todas as Regiões</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  
+  <!-- ✅ SEEDRANDOM (incluso, mas não usado com RSS real) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/seedrandom/3.0.5/seedrandom.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Notícias Diária Brasil</h1>
+      <p>Cobertura nacional de todas as regiões e estados</p>
+      <div class="state-filter">
+        <select id="state-select">
+          <option value="all">Todos os Estados</option>
+          <option value="AC">Acre</option>
+          <option value="AL">Alagoas</option>
+          <option value="AP">Amapá</option>
+          <option value="AM">Amazonas</option>
+          <option value="BA">Bahia</option>
+          <option value="CE">Ceará</option>
+          <option value="DF">Distrito Federal</option>
+          <option value="ES">Espírito Santo</option>
+          <option value="GO">Goiás</option>
+          <option value="MA">Maranhão</option>
+          <option value="MT">Mato Grosso</option>
+          <option value="MS">Mato Grosso do Sul</option>
+          <option value="MG">Minas Gerais</option>
+          <option value="PA">Pará</option>
+          <option value="PB">Paraíba</option>
+          <option value="PR">Paraná</option>
+          <option value="PE">Pernambuco</option>
+          <option value="PI">Piauí</option>
+          <option value="RJ">Rio de Janeiro</option>
+          <option value="RN">Rio Grande do Norte</option>
+          <option value="RS">Rio Grande do Sul</option>
+          <option value="RO">Rondônia</option>
+          <option value="RR">Roraima</option>
+          <option value="SC">Santa Catarina</option>
+          <option value="SP">São Paulo</option>
+          <option value="SE">Sergipe</option>
+          <option value="TO">Tocantins</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="regions-grid">
+      <div class="region-card" data-region="norte">
+        <h3>Região Norte</h3>
+        <div class="states-list">AC, AP, AM, PA, RO, RR, TO</div>
+      </div>
+      <div class="region-card" data-region="nordeste">
+        <h3>Região Nordeste</h3>
+        <div class="states-list">AL, BA, CE, MA, PB, PE, PI, RN, SE</div>
+      </div>
+      <div class="region-card" data-region="centro-oeste">
+        <h3>Centro-Oeste</h3>
+        <div class="states-list">DF, GO, MT, MS</div>
+      </div>
+      <div class="region-card" data-region="sudeste">
+        <h3>Sudeste</h3>
+        <div class="states-list">ES, MG, RJ, SP</div>
+      </div>
+      <div class="region-card" data-region="sul">
+        <h3>Região Sul</h3>
+        <div class="states-list">PR, RS, SC</div>
+      </div>
+    </div>
+
+    <div id="news-container">
+      <div class="loading">Carregando notícias de todo o Brasil...</div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Notícias Diária Brasil - Fontes oficiais e públicas</p>
+      <p>Notícias de agências governamentais, sem direitos autorais</p>
+    </div>
+  </footer>
+
+  <!-- ✅ Seu JS -->
+  <script src="js/news-loader.js"></script>
+</body>
+</html>
